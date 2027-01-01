@@ -13,7 +13,7 @@
         "php": ">=8.4"
     },
     "require-dev": {
-        "wp-cli/wp-cli-bundle": "^2.12",
+        "wp-cli/wp-cli-bundle": "^3.0",
         "squizlabs/php_codesniffer": "^4.0",
         "brianhenryie/strauss": "=0.21.1"
     },
